@@ -5,8 +5,8 @@ from pathlib import Path
 # 1. CẤU HÌNH BỎ QUA
 IGNORE_DIRS = {
     '.git', '.svn', '.hg', '__pycache__', 'node_modules', 'venv', '.venv', 
-    'env', 'dist', 'build', '.next', '.nuxt', '.idea', '.vscode', 'target', 
-    'bin', 'obj', 'vendor', 'coverage', '.pytest_cache', '.mypy_cache'
+    'env', 'dist', 'build', '.next', '.nuxt', '.idea', '.vscode', '.vs', 'target', 
+    'bin', 'obj', 'vendor', 'coverage', '.pytest_cache', '.mypy_cache', 'out'
 }
 
 IGNORE_EXTENSIONS = {
