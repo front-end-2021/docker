@@ -64,7 +64,7 @@ def generate_tree(root_dir: Path) -> str:
     return "\n".join(tree_lines)
 
 def pack_project(
-    root_path: str = ".", 
+    root_path: str = ".", # Thư mục cụ thể ./sdl-rts
     output_file: str = "project_context.md",
     compact_lines: bool = True
 ):
@@ -76,7 +76,7 @@ def pack_project(
         "## 1. Cấu trúc thư mục",
         "```text",
         tree_str,
-        "```\n",
+        "\n```\n",
         "## 2. Chi tiết mã nguồn\n"
     ]
     
@@ -100,7 +100,7 @@ def pack_project(
                 lang = LANG_MAP.get(ext_clean, ext_clean or 'text')
                 
                 # Dùng 4 dấu nháy ngược (````) để tránh xung đột nếu file chứa sẵn block code ```
-                packed_content.append(f"### `{rel_file.as_posix()}`")
+                packed_content.append(f"### {rel_file.as_posix()}")
                 packed_content.append(f"````{lang}")
                 packed_content.append(content)
                 packed_content.append("````\n")
