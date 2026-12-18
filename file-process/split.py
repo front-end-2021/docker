@@ -2,9 +2,9 @@ import os
 import re
 
 # Tên file txt đầu vào của bạn
-INPUT_TXT = "taskflow-all-files.txt"
+INPUT_TXT = "remove_comments.txt"
 # Thư mục chứa kết quả sau khi tách
-OUTPUT_DIR = "Task-flow" 
+OUTPUT_DIR = "rmcmt" 
 
 def split_files():
     if not os.path.exists(INPUT_TXT):
